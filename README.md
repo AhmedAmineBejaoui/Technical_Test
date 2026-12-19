@@ -1,3 +1,30 @@
+<!-- portfolio-language-guide -->
+# Technical_Test
+
+**English** · [Deutsch](#deutsch) · [Français](#français)
+
+Explore the Technical_Test source code and existing documentation. · Java
+
+<details>
+<summary>Deutsch</summary>
+
+## Deutsch
+
+Quellcode und vorhandene Dokumentation von Technical_Test entdecken. · Java
+
+</details>
+
+<details>
+<summary>Français</summary>
+
+## Français
+
+Découvrir le code source et la documentation existante de Technical_Test. · Java
+
+</details>
+
+---
+
 # Qartis Project
 
 ## Overview
